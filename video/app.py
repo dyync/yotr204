@@ -60,7 +60,7 @@ def load_model(model_id, device, dtype):
         #         use_safetensors=True
         #     ).to(device)
         current_model = DiffusionPipeline.from_pretrained(
-            "stabilityai/stable-diffusion-2"
+            "stabilityai/stable-diffusion-2-1"
         ).to(device)
         print(f'[{datetime.now().strftime("%Y-%m-%d %H:%M:%S")}] [START] [load_model] [success] Model loaded!')
     except Exception as e:
